@@ -1,0 +1,17 @@
+.container{
+    width: 700px;
+    font-family: poppins;
+    color: #36454F;
+}
+
+.content{
+   text-align: end;
+}
+
+.header{
+    text-align: center;
+    font-family: poppins;
+    margin-top: 30px;
+    color: #36454F;
+}
+

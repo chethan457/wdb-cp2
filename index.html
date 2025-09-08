@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chethan's Portfolio</title>
+    <link href="./style.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Cormorant+Infant:ital,wght@0,300..700;1,300..700&family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./footer.css" />
+  </head>
+  <body>
+    <main>
+      
+      <section class="nav">
+        <div class="logo">
+          <a href="./image.png" target="_blank">
+            <img src="./image.png" class="image" alt="logoimage" />
+          </a>
+        </div>
+
+        <button class="menu-toggle">☰</button>
+
+        <div class="nav-links">
+          <div><a href="./Educational.html">Education</a></div>
+          <div><a href="./skills.html">Skills</a></div>
+          <div><a href="./projects.html">Projects</a></div>
+          <div><a href="./certificates.html">Certificates</a></div>
+        </div>
+      </section>
+
+      <section class="introduction">
+        <div class="intro-names">
+          <p class="subgreet">Hello! I'm chethan H</p>
+          <p class="intro">
+            Creating Digital Solutions That Matter Passionate developer building
+            user-friendly applications and solving real-world problems through
+            code.
+          </p>
+          <p class="links">
+            <a href="contactform.html"><button>Contact Me</button></a>
+          </p>
+        </div>
+
+        <div class="intro-photo">
+          <img
+            src="./frontpageimage.png"
+            class="intro-image"
+            alt="web developer picture"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="socialmedia">
+        <div class="linkedin">
+          <a
+            class="Linkedin"
+            href="https://www.linkedin.com/in/chethan-h-577aa42ab/"
+            >Linkedin <img src="./linkedin.svg" alt="linkedin"
+          /></a>
+        </div>
+        <div class="github">
+          <a class="Github" href="https://github.com/chethan457"
+            >Github <img src="./github.svg" alt="github"
+          /></a>
+        </div>
+        <div class="instagram">
+          <a class="Instagram" href="https://www.instagram.com/chethan_h01/"
+            >Instagram <img src="./instagram.svg" alt="insta"
+          /></a>
+        </div>
+      </div>
+      <div class="copyright">@Chethan</div>
+    </footer>
+
+    <script>
+      const toggleButton = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      toggleButton.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+.container{
+    height: 100vh;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+.header{
+    text-align: center;
+    color: #36454F;
+    font-family: poppins;
+    padding: 20px;
+    margin: 10px;
+}
+
+
+
+.card{
+     background:linear-gradient(to right, #FDF5E6 0%, #D2B48C 100%);
+     color: #36454F;
+}
+
+@media (min-width: 992px) {
+    .col-lg-4 {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+}
+
+@media (max-width: 500px) {
+    .header{
+        text-align: center;
+        width: 100%;
+        
+    }
+}

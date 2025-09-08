@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <style>
+      .container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        align-items: center;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 50px;
+      }
+
+      .container1,
+      .container2,
+      .container3,
+      .container4 {
+        display: flex;
+        flex-direction: column;
+        min-width: 200px;
+        max-width: 300px;
+        background: #fff;
+        border: 0.5px solid black;
+        padding: 20px;
+        gap: 7px;
+        align-items: center;
+        justify-content: flex-start;
+        border-radius: 10px;
+      }
+
+      .mainheader {
+        text-align: center;
+        color: #444;
+        margin-top: 30px;
+        font-family: poppins;
+        color: #36454f;
+      }
+
+      @media (max-width: 768px) {
+        .mainheader {
+          text-align: center;
+        }
+        .container {
+          display: grid;
+          grid-template-columns: repeat(2, 1fr);
+          grid-template-rows: repeat(2, 1fr);
+          align-items: center;
+          gap: 10px;
+          justify-content: center;
+          margin-top: 50px;
+        }
+      }
+
+      @media (max-width: 450px) {
+        .container {
+           place-items: center; 
+          grid-template-columns: 1fr;
+          grid-template-rows: 1fr 1fr 1fr 1fr;
+        }
+        
+      }
+    </style>
+  </head>
+  <body>
+    <div class="mainheader">
+      <h2>Showcasing my key skills.</h2>
+    </div>
+    <div class="container">
+      <div class="container1">
+        <div class="header"><h5>Frontend Development</h5></div>
+        <span class="badge rounded-pill text-bg-primary"> HTML5</span>
+        <span class="badge rounded-pill text-bg-secondary">CSS3 </span>
+        <span class="badge rounded-pill text-bg-warning">Flexbox</span>
+        <span class="badge rounded-pill text-bg-info">Grid</span>
+        <span class="badge rounded-pill text-bg-light">bootstrap</span>
+        <span class="badge rounded-pill text-bg-dark">JavaScript</span>
+        <span class="badge rounded-pill text-bg-success"
+          >Responsive Design</span
+        >
+      </div>
+
+      <div class="container2">
+        <div class="header"><h5>Design & UI/UX Tools</h5></div>
+        <span class="badge rounded-pill text-bg-success">Figma (basic)</span>
+        <span class="badge rounded-pill text-bg-danger"
+          >Photoshop (learning)</span
+        >
+      </div>
+      <div class="container3">
+        <div class="header"><h5>AI & Data Concepts</h5></div>
+        <span class="badge rounded-pill text-bg-warning">Generative AI</span>
+        <span class="badge rounded-pill text-bg-info">Prompt Engineering</span>
+        <span class="badge rounded-pill text-bg-light">Data Storytelling</span>
+        <span class="badge rounded-pill text-bg-dark">
+          Exploratory Data Analysis</span
+        >
+      </div>
+      <div class="container4">
+        <div class="header"><h5>Developer Tools</h5></div>
+        <span class="badge rounded-pill text-bg-success">Git</span>
+        <span class="badge rounded-pill text-bg-danger">GitHub</span>
+        <span class="badge rounded-pill text-bg-primary">VS Code</span>
+        <span class="badge rounded-pill text-bg-secondary"
+          >GitHub Copilot
+        </span>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

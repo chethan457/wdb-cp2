@@ -1,0 +1,39 @@
+#carouselExampleIndicators {
+  max-width: 900px;
+  max-height: 700px;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+#carouselExampleIndicators .carousel-item img {
+  max-height: 700px;
+  object-fit: contain;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: red;
+  border-radius: 50%;
+  max-width: 40px;
+  max-height: 40px;
+  top: 50%;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: gray;
+  max-width: 40px;
+  max-height: 5px;
+  border-radius: 5px;
+}
+
+.carousel-indicators .active {
+  background-color: blue;
+}
+
+.header {
+  margin-top: 30px;
+  text-align: center;
+  font-family: Poppins;
+  color: #36454f;
+}
+
+

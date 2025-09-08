@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="contactform.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div id="image-container">
+        <a href="index.html"
+          ><img src="./image.png" alt="image" class="image"
+        /></a>
+      </div>
+      <div id="form-intro">
+        Hey Guys, you can write to me about your queries. i will reach you soon
+      </div>
+      <div id="form-container">
+        <form id="contact-form">
+          <label>
+            Name<br />
+            <input
+              type="text"
+              name="name"
+              class="name"
+              placeholder="Enter your name"
+              required
+            />
+          </label>
+          <label>
+            Email<br />
+            <input
+              type="text"
+              name="email"
+              class="email"
+              placeholder="Enter your email"
+              required
+            />
+          </label>
+          <label>
+            Number<br />
+            <input
+              type="numbers"
+              name="number"
+              class="number"
+              placeholder="Enter your phone number"
+              required
+            />
+          </label>
+          <label>
+            Message<br />
+            <textarea
+              name="message"
+              class="message"
+              placeholder="Enter your message"
+              required
+            ></textarea>
+          </label>
+          <button class="button">Submit</button>
+        </form>
+      </div>
+      <div id="greet" style="display: none">
+        <p>Thank you for the response. I will get back to you soon ✨.</p>
+      </div>
+    </div>
+    <script>
+      document
+        .getElementById("contact-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault(); // stop form from submitting for demonstration
+          document.getElementById("form-container").style.display = "none";
+          document.getElementById("image-container").style.display = "none";
+          document.getElementById("form-intro").style.display = "none";
+          document.getElementById("greet").style.display = "block";
+        });
+    </script>
+  </body>
+</html>
